@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พรรค Nexon เบอร์ 2 | โรงเรียนบางมดวิทยา “สีสุกหวาดจวนอุปถัมภ์”</title>
+  <meta name="description" content="เว็บไซต์หาเสียงอย่างเป็นทางการของพรรค Nexon เบอร์ 2 เลือกตั้งสภานักเรียน โรงเรียนบางมดวิทยา “สีสุกหวาดจวนอุปถัมภ์”" />
+
+  <!-- Google Fonts: Anuphan (Thai) & Inter (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Anuphan', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['Inter', 'Anuphan', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#000000',
+            surface: '#08080c',
+            nexonBlue: '#3b82f6',
+            nexonBlueLight: '#60a5fa',
+            nexonCrimson: '#eab308',
+            nexonBurgundy: '#854d0e',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+body{background:#0b1736;color:#f4f4f5;font-family:'Anuphan','Inter',sans-serif;margin:0;overflow-x:hidden}
+section[id]{scroll-margin-top:72px}
+.glass-nav{background:#0b1736;border-bottom:1px solid #253a6e}
+.glass-card{background:#132450;transition:background-color .2s}
+article.glass-card:hover{background:#1a2e63}
+.text-titanium{color:#fff}
+.text-nexon-gradient{color:#facc15}
+.modal-backdrop{opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.modal-backdrop.open{opacity:1;visibility:visible}
+.seg-btn.active{background:#f4f4f5;color:#0b1736}
+.mobile-drawer{display:none}.mobile-drawer.open{display:block}
+
+/* ความลึกและเอฟเฟกต์ */
+body{background:radial-gradient(1200px 700px at 50% -10%,#1b316b 0%,transparent 70%),#0b1736 fixed}
+.glass-nav{background:rgba(11,23,54,.72);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 8px 24px rgba(2,6,20,.35)}
+.modal-backdrop{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.modal-panel{box-shadow:0 32px 80px rgba(2,6,20,.65);transform:translateY(20px) scale(.97);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.open .modal-panel{transform:none}
+article.glass-card,#vote .rounded-2xl,#team figure>div{box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 2px 4px rgba(2,6,20,.3),0 16px 36px rgba(2,6,20,.38);transition:transform .25s,box-shadow .25s,background-color .25s}
+@media (hover:hover){article.glass-card:hover,#team figure:hover>div{transform:translateY(-4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 8px rgba(2,6,20,.3),0 28px 56px rgba(2,6,20,.5)}}
+.reveal{opacity:0;translate:0 24px}
+.reveal.in{opacity:1;translate:0 0;transition:opacity .5s,translate .5s}
+
+/* Modern ambient backdrop and layered depth */
+:root{color-scheme:dark;--glow-blue:rgba(56,130,246,.22);--glow-gold:rgba(245,158,11,.14)}
+body{position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% -18%,rgba(56,130,246,.25),transparent 48%),linear-gradient(180deg,#091329 0%,#0b1736 44%,#080d20 100%);background-attachment:fixed}
+.ambient-backdrop{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background-image:radial-gradient(rgba(173,198,255,.13) .7px,transparent .7px),linear-gradient(rgba(122,158,232,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(122,158,232,.035) 1px,transparent 1px);background-size:26px 26px,72px 72px,72px 72px;mask-image:linear-gradient(to bottom,black,rgba(0,0,0,.45) 68%,transparent);-webkit-mask-image:linear-gradient(to bottom,black,rgba(0,0,0,.45) 68%,transparent)}
+.ambient-backdrop::before,.ambient-backdrop::after{content:"";position:absolute;border-radius:9999px;filter:blur(84px);transform:translateZ(0);animation:backdrop-drift 20s ease-in-out infinite alternate}
+.ambient-backdrop::before{width:min(62vw,760px);height:min(62vw,760px);top:4vh;left:-22vw;background:radial-gradient(circle,rgba(56,130,246,.34),rgba(73,104,224,.12) 42%,transparent 70%)}
+.ambient-backdrop::after{width:min(54vw,650px);height:min(54vw,650px);top:42vh;right:-21vw;background:radial-gradient(circle,rgba(245,158,11,.19),rgba(124,58,237,.1) 40%,transparent 70%);animation-duration:25s;animation-delay:-7s}
+@keyframes backdrop-drift{from{translate:0 -2%;scale:.92}to{translate:4% 5%;scale:1.08}}
+.glass-nav{background:rgba(7,15,35,.68);border-bottom-color:rgba(148,173,255,.14);box-shadow:0 12px 40px rgba(2,6,20,.28),0 1px 0 rgba(255,255,255,.035)}
+.glass-card{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(145deg,rgba(25,46,91,.82),rgba(14,30,65,.76));border:1px solid rgba(155,180,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 18px 48px rgba(1,7,24,.26);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.glass-card::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(420px circle at var(--pointer-x,50%) var(--pointer-y,0%),rgba(111,166,255,.13),transparent 62%);opacity:0;transition:opacity .3s}
+@media (hover:hover){article.glass-card:hover{background:linear-gradient(145deg,rgba(31,57,111,.9),rgba(16,34,74,.86));border-color:rgba(155,190,255,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 30px 70px rgba(1,7,24,.48),0 0 32px rgba(59,130,246,.08)}article.glass-card:hover::before{opacity:1}}
+#hero{isolation:isolate}#hero::before{content:"";position:absolute;z-index:-1;width:min(76vw,920px);height:460px;top:4rem;left:50%;transform:translateX(-50%);pointer-events:none;background:radial-gradient(ellipse,rgba(56,130,246,.18),rgba(245,158,11,.07) 42%,transparent 72%);filter:blur(22px)}
+#vote .rounded-2xl,#team figure>div{border:1px solid rgba(155,180,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 18px 48px rgba(1,7,24,.32)}
+@media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+.member-card{text-align:center;cursor:pointer;color:inherit;position:relative;--member-ring:#2563eb}
+.member-president{--member-ring:#facc15}.member-deputy{--member-ring:#ef4444}
+.member-running-border{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2;opacity:0;stroke:var(--member-ring);fill:none}
+.member-running-border rect{stroke-width:5;stroke-linecap:round;stroke-dasharray:42 358;stroke-dashoffset:400;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 3px var(--member-ring)) drop-shadow(0 0 8px var(--member-ring))}
+.member-running-border .member-laser-core{stroke:#fff;stroke-width:1.35;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 8px var(--member-ring))}
+.member-card.member-visible .member-running-border{animation:member-border-fade 3.6s ease 1.2s forwards}
+.member-card.member-visible .member-running-border rect{animation:member-border-run 3.6s linear 1.2s forwards}
+@keyframes member-border-run{to{stroke-dashoffset:0}}
+.team-extra{overflow:hidden;max-height:0;opacity:0;transform:translateY(-12px);transition:max-height .65s cubic-bezier(.2,.75,.25,1),opacity .35s ease,transform .45s ease}
+.team-extra:not(.team-collapsed){opacity:1;transform:translateY(0)}
+.team-extra.team-collapsed{pointer-events:none}
+.member-card.member-collapse-out{animation:member-card-exit .32s ease var(--member-exit-delay,0ms) both}
+@keyframes member-card-exit{to{opacity:0;transform:translateY(-10px) scale(.985);filter:blur(3px)}}.member-card.member-expand-in{animation:member-card-enter .5s cubic-bezier(.2,.75,.25,1) var(--member-enter-delay,0ms) both}
+@keyframes member-card-enter{from{opacity:0;transform:translateY(18px) scale(.98);filter:blur(4px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes member-border-fade{0%{opacity:0}12%{opacity:1}84%{opacity:1}100%{opacity:0}}
+.member-card.member-animation-done .member-running-border{opacity:0!important;animation:none!important}
+.member-card.member-animation-done .member-running-border rect{stroke-dashoffset:0;animation:none!important}
+.member-card:focus-visible{outline:2px solid var(--member-ring);outline-offset:3px}
+@media (hover:hover){.member-card:hover{transform:translateY(-4px);border-color:var(--member-ring);box-shadow:inset 0 1px 0 rgba(255,255,255,.13),0 30px 70px rgba(1,7,24,.48)}}
+@media(prefers-reduced-motion:reduce){.member-card.member-visible .member-running-border{opacity:0;animation:none}.member-card.member-visible .member-running-border rect{animation:none}.member-card.member-expand-in{animation:none}.member-card.member-collapse-out{animation:none}.team-extra{transition:none}}
+.policy-icon{width:2.35rem;height:2.35rem;display:inline-flex;flex:none;align-items:center;justify-content:center;border-radius:.8rem;color:#bfdbfe;background:linear-gradient(145deg,rgba(96,165,250,.2),rgba(129,140,248,.09));border:1px solid rgba(147,197,253,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 8px 20px rgba(0,0,0,.18)}
+.policy-icon svg{width:1.25rem;height:1.25rem}.policy-icon-large{width:3rem;height:3rem;border-radius:1rem}.policy-icon-large svg{width:1.5rem;height:1.5rem}
+</style>
+</head>
+<body class="antialiased selection:bg-blue-500/30 selection:text-white">
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+
+  <!-- =========================================
+       1. STICKY FROSTED GLASS NAVBAR
+       ========================================= -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 sm:h-[72px] flex items-center justify-between">
+        <!-- Brand Logo & Number 2 Pill -->
+        <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
+          <!--
+            หมายเหตุสำหรับ GitHub Pages:
+            หากต้องการใช้ไฟล์รูปโลโก้จริง ให้แทนที่แท็ก <svg> ด้านล่างด้วย:
+            <img src="logo.png" alt="พรรค Nexon" class="w-9 h-9 rounded-xl object-contain" />
+          -->
+          <img src="data:image/png;base64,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" alt="Nexon เบอร์ 2" class="w-16 h-16 sm:w-[76px] sm:h-[76px] rounded-xl object-contain drop-shadow-[0_0_18px_rgba(255,255,255,0.18)]" />
+
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300">
+          <a href="#hero" class="hover:text-white transition-colors">หน้าแรก</a>
+          <a href="#vision" class="hover:text-white transition-colors">วิสัยทัศน์</a>
+          <a href="#policies" class="hover:text-white transition-colors">7 นโยบาย</a>
+          <a href="#experience" class="hover:text-white transition-colors">ทำไมต้องเบอร์ 2</a>
+          <a href="#team" class="hover:text-white transition-colors">สมาชิก</a>
+          <a href="#contact" class="hover:text-white transition-colors">ติดต่อ</a>
+          <a href="#policies" class="px-4 py-2 rounded-full bg-white text-black font-semibold text-xs tracking-wide hover:bg-zinc-200 transition-all">
+            กาเบอร์ 2
+          </a>
+        </nav>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="เปิดเมนู" class="md:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-zinc-200 hover:bg-white/10 transition-colors">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Glass Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer md:hidden border-t border-white/10 bg-[#0b1736]">
+      <div class="px-5 py-4 flex flex-col gap-2 text-base font-medium text-zinc-200">
+        <a href="#hero" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white/10 transition-colors">หน้าแรก</a>
+        <a href="#vision" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white/10 transition-colors">วิสัยทัศน์</a>
+        <a href="#policies" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white/10 transition-colors">7 นโยบาย</a>
+        <a href="#experience" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white/10 transition-colors">ทำไมต้องเบอร์ 2</a>
+        <a href="#team" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white/10">สมาชิก</a>
+        <a href="#contact" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white/10 transition-colors">ติดต่อพรรค</a>
+        <a href="#policies" class="mobile-link mt-2 py-3 px-4 rounded-full bg-white text-black text-center font-semibold">เข้าคูหา กาเบอร์ 2</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+    <!-- =========================================
+         2. HERO SECTION (APPLE PRO LAUNCH STYLE)
+         ========================================= -->
+    <section id="hero" class="relative flex flex-col items-center pt-36 pb-20 px-4 sm:px-6 overflow-hidden">
+      <div id="hero-parallax" class="max-w-5xl mx-auto w-full flex flex-col items-center text-center will-change-transform">
+        <p class="text-sm text-slate-400 mb-6">เลือกตั้งสภานักเรียน • โรงเรียนบางมดวิทยา “สีสุกหวาดจวนอุปถัมภ์”</p>
+<h1 class="font-bold tracking-tight leading-none mb-8"><span class="block text-6xl sm:text-8xl">NEXON</span><span class="block text-4xl sm:text-6xl text-amber-400 mt-3">เบอร์ 2</span></h1>
+<!-- Subheadline -->
+        <p class="max-w-2xl text-base sm:text-xl md:text-2xl text-zinc-300/90 font-normal leading-relaxed mb-10 px-2">
+          มาช่วยกันทำให้โรงเรียนเป็นพื้นที่ที่เรียนรู้ได้เต็มที่ ใช้ชีวิตได้สะดวก และเปิดรับเสียงของทุกคน
+        </p>
+
+        <!-- Primary & Secondary Apple-Style Pill Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 w-full sm:w-auto">
+          <a href="#policies" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-black font-semibold text-base hover:bg-zinc-200 transition-all flex items-center justify-center gap-2">
+            <span>สำรวจ 7 นโยบาย</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+          <a href="#experience" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white/[0.06] border border-white/15 text-white font-medium text-base hover:bg-white/[0.12] hover:border-white/30 transition-all flex items-center justify-center gap-2">
+            <span>ดูจุดเด่นพรรค</span>
+          </a>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <!-- =========================================
+         3. BIG STATEMENT / KINETIC HIGHLIGHT STRIP
+         ========================================= -->
+    <section id="vision" class="relative py-24 sm:py-32 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-4xl mx-auto mb-16 sm:mb-20">
+          
+          <h2 class=" text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.18] text-titanium">
+            เราอยากเห็นโรงเรียนที่ดีขึ้น <br class="hidden sm:block" />
+            ด้วย<span class="text-nexon-gradient">สิ่งที่ทำได้จริง</span>และเริ่มได้จากเสียงของนักเรียนทุกคน
+          </h2>
+        </div>
+
+        <!-- 3 Kinetic Stat Pillars -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+          <div class=" border-t border-[#253a6e] pt-6 text-center">
+            <div class="relative z-10">
+              <div class="font-display font-black text-5xl sm:text-6xl text-white mb-2">
+                7
+              </div>
+              <h3 class="text-lg font-semibold text-white mb-1.5">นโยบายทำได้จริง</h3>
+              <p class="text-sm text-slate-400 leading-relaxed">ออกแบบจากปัญหาจริงของเพื่อนๆ ในโรงเรียน พร้อมแผนลงมือทำชัดเจน</p>
+            </div>
+          </div>
+
+          <div class=" border-t border-[#253a6e] pt-6 text-center">
+            <div class="relative z-10">
+              <div class="font-display font-black text-5xl sm:text-6xl text-nexon-gradient mb-2">
+                100%
+              </div>
+              <h3 class="text-lg font-semibold text-white mb-1.5">พื้นที่ปลอดภัยและรับฟัง</h3>
+              <p class="text-sm text-slate-400 leading-relaxed">รับฟังทุกเสียงแบบไม่ระบุตัวตน พร้อมคอมมูฯ ที่ยืนยันตัวตนเพื่อความปลอดภัย</p>
+            </div>
+          </div>
+
+          <div class=" border-t border-[#253a6e] pt-6 text-center">
+            <div class="relative z-10">
+              <div class="font-display font-black text-5xl sm:text-6xl text-white mb-2">
+                360°
+              </div>
+              <h3 class="text-lg font-semibold text-white mb-1.5">ครบทุกไลฟ์สไตล์</h3>
+              <p class="text-sm text-slate-400 leading-relaxed">ครอบคลุมทั้งการเรียน กีฬา ศิลปะ การแสดง สวัสดิการ และอีสปอร์ต</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         4. 7 POLICIES BENTO GRID SECTION
+         ========================================= -->
+    <section id="policies" class="relative py-20 sm:py-28 px-4 sm:px-6">
+      <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
+          <div class="max-w-2xl">
+            
+            <h2 class=" text-3xl sm:text-5xl font-bold tracking-tight text-titanium leading-tight">
+              7 นโยบายที่จะเปลี่ยนโรงเรียน<br class="hidden sm:block" />ให้จึ้งกว่าเดิม
+            </h2>
+          </div>
+
+          <!-- Apple-Style Segmented Control Filter Bar -->
+          <div class=" inline-flex flex-wrap sm:flex-nowrap items-center gap-1 p-1.5 rounded-2xl bg-white/[0.05] border border-white/10 self-start lg:self-auto">
+            <button data-filter="all" class="seg-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-zinc-300">
+              ทั้งหมด (7)
+            </button>
+            <button data-filter="tech" class="seg-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-400 hover:text-white">
+              การเรียน & เทค
+            </button>
+            <button data-filter="sport" class="seg-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-400 hover:text-white">
+              กีฬา & อีสปอร์ต
+            </button>
+            <button data-filter="art" class="seg-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-400 hover:text-white">
+              ศิลปะ & สวัสดิการ
+            </button>
+          </div>
+        </div>
+
+        <!-- Bento Grid Container (Populated Dynamically via JS for clean modal & upvote sync) -->
+        <div id="bento-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <!-- Cards injected by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         5. NEXON EXPERIENCE ("ทำไมต้องเลือกเบอร์ 2")
+         ========================================= -->
+    <section id="experience" class="relative py-24 sm:py-32 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          
+          <h2 class=" text-3xl sm:text-5xl font-bold tracking-tight text-titanium mb-4">
+            ทำไมต้องเลือกพรรค Nexon เบอร์ 2
+          </h2>
+          <p class=" text-slate-400 text-base sm:text-lg">
+            เราผสานเทคโนโลยี ความคิดสร้างสรรค์ และความใส่ใจในรายละเอียดเล็กๆ เพื่อให้ทุกวันในโรงเรียนมีความหมายมากขึ้น
+          </p>
+        </div>
+
+        <div class="space-y-5 sm:space-y-6">
+          <!-- Feature 1 -->
+          <div class=" border-t border-[#253a6e] pt-8">
+            
+            <div class="relative z-10 flex-1">
+              
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-2">Smart Digital Ecosystem</h3>
+              <p class="text-zinc-300/90 text-sm sm:text-base leading-relaxed">
+                นำเทคโนโลยีมาลดความยุ่งยากในชีวิตประจำวัน ทั้งเว็บศูนย์รวมการเรียน Nexon Hub, ระบบเว็บจองคิวคอร์ดแบดมินตันล่วงหน้า และเซิร์ฟเวอร์ Discord ที่ยืนยันตัวตนเพื่อความปลอดภัยของเด็กโรงเรียนเราโดยเฉพาะ
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class=" border-t border-[#253a6e] pt-8">
+            
+            <div class="relative z-10 flex-1">
+              
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-2">พื้นที่สำหรับทุกความถนัด</h3>
+              <p class="text-zinc-300/90 text-sm sm:text-base leading-relaxed">
+                ไม่ว่าจะสายเรียน สายอาร์ตออกแบบตารางเรียน สายกีฬาเปตอง-จานร่อน-แบดมินตัน สายแสดงละครเวที Shine Beyond SS2 หรือสายเกมเมอร์ Free Fire & RoV ทุกคนมีเวทีปล่อยของอย่างเท่าเทียม
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class=" border-t border-[#253a6e] pt-8">
+            
+            <div class="relative z-10 flex-1">
+              
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-2">ใส่ใจเรื่องเล็กๆ ที่สำคัญ</h3>
+              <p class="text-zinc-300/90 text-sm sm:text-base leading-relaxed">
+                ดูแลสวัสดิการในชีวิตประจำวันอย่างต่อเนื่อง ตั้งแต่ห้องน้ำที่สะอาด หอม และมีของใช้จำเป็นพร้อมเสมอ ไปจนถึงช่องทางรับฟังปัญหาแบบไม่ระบุตัวตนที่พร้อมเคียงข้างทุกคน
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="py-20 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl sm:text-5xl font-bold text-center mb-12">สมาชิกพรรค Nexon</h2>
+        <div id="team-grid" class="space-y-5 sm:space-y-6"></div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         6. VOTE CTA SECTION ("เข้าคูหา กาเบอร์ 2")
+         ========================================= -->
+    <section id="contact" class="relative py-20 sm:py-24 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10 sm:mb-12">
+          <p class="text-sm font-semibold tracking-wide text-amber-300 mb-3">ติดตามข่าวสารและกิจกรรม</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white">ติดต่อพรรค Nexon</h2>
+          <p class="mt-4 text-slate-400">ติดตามช่องทางโซเชียลของพรรคได้ที่นี่</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+          <div class="glass-card rounded-2xl p-5 sm:p-7 flex items-center gap-4 sm:gap-5">
+            <span class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center bg-white/[0.06] border border-white/10 flex-none">
+              <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 4v10.2a3 3 0 1 1-2-2.82V8.1l8-1.75v8.05a3 3 0 1 1-2-2.82V4.8z" stroke="#22d3ee" stroke-width="2.2" transform="translate(-.7 0)"/>
+                <path d="M14 4v10.2a3 3 0 1 1-2-2.82V8.1l8-1.75v8.05a3 3 0 1 1-2-2.82V4.8z" stroke="#f472b6" stroke-width="2.2" transform="translate(.7 0)"/>
+                <path d="M14 4v10.2a3 3 0 1 1-2-2.82V8.1l8-1.75v8.05a3 3 0 1 1-2-2.82V4.8z" stroke="white" stroke-width="1.2"/>
+              </svg>
+            </span>
+            <div class="min-w-0">
+              <p class="text-xs uppercase tracking-widest text-slate-400">TikTok</p>
+              <p class="text-lg sm:text-xl font-bold text-white mt-1">รอลง</p>
+              <p class="text-sm text-slate-500 mt-1">กำลังเตรียมช่องทาง</p>
+            </div>
+            <span class="ml-auto text-xs rounded-full px-3 py-1 bg-white/[0.06] border border-white/10 text-slate-400">เร็ว ๆ นี้</span>
+          </div>
+          <a href="https://www.instagram.com/bmw.nexon/" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 sm:p-7 flex items-center gap-4 sm:gap-5 group hover:border-amber-300/30 transition-all">
+            <span class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br from-fuchsia-500/20 via-rose-500/15 to-amber-400/20 border border-white/10 flex-none text-white">
+              <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <div class="min-w-0">
+              <p class="text-xs uppercase tracking-widest text-slate-400">Instagram</p>
+              <p class="text-lg sm:text-xl font-bold text-white mt-1 group-hover:text-amber-200 transition-colors">@bmw.nexon</p>
+              <p class="text-sm text-slate-400 mt-1">ติดตามพรรค Nexon</p>
+            </div>
+            <svg class="w-5 h-5 ml-auto flex-none text-slate-500 group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================
+       7. MINIMAL APPLE-STYLE FOOTER
+       ========================================= -->
+  <footer class="relative z-10 border-t border-white/10 bg-[#08112a]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+      <div class="text-center sm:text-left">
+        <p class="text-zinc-200 font-semibold">พรรค Nexon เบอร์ 2</p>
+        <p class="mt-0.5">© ชาชิน</p>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="#hero" class="hover:text-white transition-colors">หน้าแรก</a>
+        <a href="#vision" class="hover:text-white transition-colors">วิสัยทัศน์</a>
+        <a href="#policies" class="hover:text-white transition-colors">7 นโยบาย</a>
+        <a href="#policies" class="hover:text-white transition-colors">ดูนโยบาย</a>
+        <a href="#contact" class="hover:text-white transition-colors">ติดต่อพรรค</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       APPLE-STYLE POLICY DETAIL MODAL POP-UP
+       ========================================= -->
+  <div id="policy-modal" class="modal-backdrop fixed inset-0 z-[80] flex items-center justify-center p-4 sm:p-6 bg-[#050b1c]/80" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel relative w-full max-w-2xl max-h-[88vh] overflow-y-auto rounded-2xl bg-[#132450] border border-white/15 p-6 sm:p-9">
+      <!-- Close Button -->
+      <button id="modal-close" aria-label="ปิดหน้าต่าง" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-zinc-200 flex items-center justify-center transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Modal Dynamic Content -->
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification (No alert() used anywhere) -->
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-[110] px-5 py-3 rounded-full bg-[#132450] border border-white/15 text-white text-sm font-medium opacity-0 pointer-events-none translate-y-[-12px] transition-all duration-300">
+    ข้อความแจ้งเตือน
+  </div>
+
+  <!-- =========================================
+       APPLICATION JAVASCRIPT
+       ========================================= -->
+  <script>
+    /**
+     * ข้อมูล 7 นโยบายหลักของพรรค Nexon เบอร์ 2 (ตรงตามไฟล์นโยบาย.txt)
+     */
+    const POLICY_ICONS = {
+      tech: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 1 4 16.5z"/><path d="M4 16.5A2.5 2.5 0 0 1 6.5 14H20M8 7h8M8 10h6"/></svg>`,
+      art: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1.2a1.8 1.8 0 0 0 1.4-2.9 1.8 1.8 0 0 1 1.4-2.9H18a3 3 0 0 0 3-3c0-5.1-4-9.2-9-9.2Z"/><path d="M7.5 10h.01M11 7h.01M15.5 9h.01"/></svg>`,
+      sport: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 4 3.5 3 3.5-3M3.5 9l4 1.5 1.2 4M20.5 9l-4 1.5-1.2 4M7 19l.5-4.5M17 19l-.5-4.5M9 14h6"/></svg>`
+    };
+
+    const POLICIES = [
+      {
+        id: '01',
+        title: 'Nexon Hub',
+        category: 'tech',
+        categoryLabel: 'การเรียน & เทค',
+        accent: 'blue',
+        featured: true,
+        summary: 'อยากทบทวนบทเรียนหรือเริ่มทำพอร์ต แต่ไม่รู้จะเริ่มตรงไหน? Nexon Hub รวมคลิปเรียน สรุปเนื้อหา แบบทดสอบ และตัวอย่างพอร์ตจากรุ่นพี่ไว้ให้หาได้ง่าย พร้อมช่องทางส่งเรื่องหรือขอความช่วยเหลือแบบไม่ระบุตัวตน',
+        highlights: [
+          'คลังคลิปเรียน ไฟล์สรุป และแบบทดสอบหลังเรียนแยกตามบท',
+          'รวมตัวอย่าง Portfolio รุ่นพี่ที่สอบติดมหาวิทยาลัยไว้เป็นแนวทาง',
+          'ช่องทางรับฟังแบบไม่ระบุตัวตน (Anonymous) เพื่อระบายหรือแจ้งปัญหาอย่างปลอดภัย'
+        ],
+      },
+      {
+        id: '02',
+        title: 'คาบเรียนตึงๆ กับลายเส้นจึ้งๆ',
+        category: 'art',
+        categoryLabel: 'ศิลปะ & สวัสดิการ',
+        accent: 'amber',
+        featured: false,
+        summary: 'ใครชอบวาดหรือออกแบบ ลองส่งลายตารางเรียนของตัวเองเข้าประกวดได้เลย เพื่อน ๆ ช่วยกันโหวตลายที่ชอบ แล้วเราจะนำลายชนะมาผลิตเป็นตารางเรียนขนาดพกพาแจกให้ใช้จริง',
+        highlights: [
+          'เปิดเวทีประกวดออกแบบลายตารางเรียนสำหรับสายอาร์ตทุกสาย',
+          'ตัดสินอย่างโปร่งใสด้วยผลโหวตจากเพื่อนๆ ในโรงเรียน',
+          'ผลิตลายชนะเลิศเป็นตารางเรียนไซซ์มินิแจกให้ใช้งานจริง'
+        ],
+      },
+      {
+        id: '03',
+        title: 'Sport Center',
+        category: 'sport',
+        categoryLabel: 'กีฬา & อีสปอร์ต',
+        accent: 'emerald',
+        featured: false,
+        summary: 'อยากเล่นกีฬาแต่ไม่รู้จะเริ่มที่อะไร? เราจะเพิ่มตัวเลือกอย่างเปตองและจานร่อน พร้อมจัดพื้นที่แบดมินตันและระบบจองคิวล่วงหน้า ให้ทุกคนวางแผนมาเล่นได้สะดวกขึ้น',
+        highlights: [
+          'เพิ่มกีฬาทางเลือกใหม่: เปตอง และ จานร่อน (Frisbee)',
+          'จัดทำคอร์ดแบดมินตันให้พร้อมใช้งานอย่างเป็นระเบียบ',
+          'มีเว็บจองคิวคอร์ดแบดมินตันล่วงหน้า ลดการยืนรอคิวนาน'
+        ],
+      },
+      {
+        id: '04',
+        title: 'ลูกมดคอมมู',
+        category: 'tech',
+        categoryLabel: 'การเรียน & เทค',
+        accent: 'indigo',
+        featured: false,
+        summary: 'พื้นที่ Discord สำหรับนักเรียนที่อยากหาเพื่อนเล่นเกมหรือพูดคุยกัน มีระบบยืนยันตัวตนก่อนเข้าใช้งาน เพื่อให้คอมมูนิตี้เป็นพื้นที่ที่ทุกคนรู้สึกสบายใจ',
+        highlights: [
+          'คอมมูนิตี้ Discord สำหรับนักเรียนโรงเรียนบางมดวิทยาฯ โดยเฉพาะ',
+          'ระบบยืนยันตัวตน (Verification) ก่อนเข้าใช้งาน ป้องกันบุคคลภายนอก',
+          'หาตี้เล่นเกมและพูดคุยแลกเปลี่ยนกันได้อย่างสบายใจ'
+        ],
+      },
+      {
+        id: '05',
+        title: 'ซ่อนกลิ่น',
+        category: 'art',
+        categoryLabel: 'ศิลปะ & สวัสดิการ',
+        accent: 'sky',
+        featured: false,
+        summary: 'ดูแลห้องน้ำให้สะอาดและพร้อมใช้มากขึ้น ด้วยการเติมของจำเป็นอย่างสบู่ล้างมือและเจลปรับอากาศ รวมถึงเตรียมกระดาษสำหรับห่อผ้าอนามัยในห้องน้ำหญิง',
+        highlights: [
+          'เติมสบู่ล้างมือและเจลปรับอากาศให้พร้อมใช้งานสม่ำเสมอ',
+          'จัดเตรียมกระดาษห่อผ้าอนามัยในห้องน้ำหญิง',
+          'ยกระดับสุขอนามัยและความสบายใจในการใช้ห้องน้ำโรงเรียน'
+        ],
+      },
+      {
+        id: '06',
+        title: 'Shine Beyond SS2',
+        category: 'art',
+        categoryLabel: 'ศิลปะ & สวัสดิการ',
+        accent: 'amber',
+        featured: false,
+        summary: 'Shine Beyond กลับมาเป็นซีซัน 2 พร้อมการแสดงละครเวทีแบบทีม ใครชอบอยู่หน้าเวทีหรือถนัดงานเบื้องหลังก็เข้ามาร่วมทำโชว์ด้วยกันได้',
+        highlights: [
+          'สานต่อความสำเร็จของเวที Shine Beyond สู่ซีซัน 2',
+          'เพิ่มไฮไลต์ใหม่: การแสดงละครเวทีแบบทีม',
+          'เปิดพื้นที่ให้ทั้งนักแสดงและทีมงานเบื้องหลังได้แสดงศักยภาพเต็มที่'
+        ],
+      },
+      {
+        id: '07',
+        title: 'Esports มดจิ๋ว',
+        category: 'sport',
+        categoryLabel: 'กีฬา & อีสปอร์ต',
+        accent: 'amber',
+        featured: false,
+        summary: 'ชวนเพื่อนตั้งทีมลงแข่ง Free Fire และ RoV ในทัวร์นาเมนต์ของโรงเรียน มาประลองฝีมือ ฝึกการทำงานเป็นทีม และเชียร์กันให้สนุก',
+        highlights: [
+          'ทัวร์นาเมนต์การแข่งขันเกมยอดนิยม: Free Fire และ RoV',
+          'เปิดโอกาสให้เพื่อนๆ ฟอร์มทีมฝึกฝนทีมเวิร์กและประชันฝีมือ',
+          'สร้างความสนุกและสีสันให้กับกิจกรรมในรั้วโรงเรียน'
+        ],
+      }
+    ];
+
+    // สมาชิกพรรค: แก้ชื่อ ตำแหน่ง และไฟล์รูปตรงนี้
+    const MEMBERS = [
+      { name: 'นางสาว อารยา เลิศอานนท์ตระกูล', photo: 'nexon_members/01-araya.jpg', nickname: 'โยโย่', instagram: '@imyoooyo', role: 'ประธานนักเรียน' },
+      { name: 'นางสาว วรรักษ์ รามศรี', photo: 'nexon_members/02-warrak.jpg', nickname: '', instagram: '', role: 'รองประธานคนที่ 1' },
+      { name: 'นางสาว อชิรญา เหล่าอุ่นอ่อน', photo: 'nexon_members/03-achiraya.jpg', nickname: 'อันปัน', instagram: '@ajiraqx.22', role: 'รองประธานคนที่ 2' },
+      { name: 'นางสาว พิมพ์ชนก อภัยไธสง', photo: 'nexon_members/04-pimchanok.jpg', nickname: 'มิ้น', instagram: '@amxint', role: 'หัวหน้าฝ่ายเลขานุการ' },
+      { name: 'นางสาว ธนัฐนุช พลนามอินทร์', photo: 'nexon_members/05-thanatnut.jpg', nickname: 'เปรี้ยว', instagram: '@0.2prexw', role: 'รองหัวหน้าฝ่ายเลขานุการ' },
+      { name: 'นางสาว ธนัฐชา พลนามอินทร์', photo: 'nexon_members/06-thanatcha.jpg', nickname: 'หมูหวาน', instagram: '@tthanat_cha', role: 'หัวหน้าฝ่ายเหรัญญิก' },
+      { name: 'นางสาว ภัทรธิดา ปัชฌาบุตร', photo: 'nexon_members/07-phattharathida.jpg', nickname: 'เฟรช', instagram: '@pattida._10', role: 'หัวหน้าฝ่ายวิชาการ' },
+      { name: 'นางสาว บุณณดา คำอิสระ', photo: 'nexon_members/08-boonnada.jpg', nickname: 'วิว', instagram: '@Boo_nnada', role: 'รองหัวหน้าฝ่ายวิชาการ' },
+      { name: 'นางสาว ปิยะฉัตร กรัดจินดา', photo: 'nexon_members/09-piyachat.jpg', nickname: 'เบล', instagram: '@__bxallzp', role: 'หัวหน้าฝ่ายกิจกรรม' },
+      { name: 'นาย ปองคุณ ป้อมประสาท', photo: 'nexon_members/10-pongkhun.jpg', nickname: 'ฟีฟ่า', instagram: '@maq_fifa', role: 'หัวหน้าฝ่ายสารวัตรนักเรียน' },
+      { name: 'นางสาว อาชิรญาณ์ แพงไทย', photo: 'nexon_members/11-achiyana.jpg', nickname: 'ออมชอม', instagram: '@xoxo.omie.e', role: 'หัวหน้าฝ่ายสวัสดิการ' },
+      { name: 'นาย เตชินท์ ทาเหล็ก', photo: 'nexon_members/12-teachin.jpg', nickname: 'ข้าวโอ๊ต', instagram: '@mameows._', role: 'หัวหน้าฝ่ายออกแบบสื่อดิจิทัล' },
+      { name: 'นาย ทักษ์ดนัย รอตวัด', photo: 'nexon_members/13-thaksadanai.jpg', nickname: 'ต้นกล้า', instagram: '@txk._k', role: 'หัวหน้าฝ่ายพัสดุ' },
+      { name: 'นางสาว สรัลพร ส่งเสริม', photo: 'nexon_members/14-saranphon.jpg', nickname: 'ไอซ์', instagram: '@sxrxn_ixc', role: 'หัวหน้าฝ่ายนันทนาการ' },
+      { name: 'นางสาว วราลักษณ์ นิลงาม', photo: 'nexon_members/15-waralak.jpg', nickname: 'บิว', instagram: '@_bxw10_', role: 'หัวหน้าฝ่ายประชาสัมพันธ์' }
+    ];
+    const renderMemberCard = (m, index, extraClass = '') => `
+      <button type="button" onclick="openMemberModal(${index})" aria-label="ดูข้อมูล ${m.name}" class="glass-card member-card w-full rounded-2xl p-4 sm:p-5 flex flex-col items-center text-center min-w-0 group ${extraClass}">
+        <svg class="member-running-border" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect class="member-laser-glow" x="1.5" y="1.5" width="97" height="97" rx="7" pathLength="400" /><rect class="member-laser-core" x="1.5" y="1.5" width="97" height="97" rx="7" pathLength="400" /></svg>
+        <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border border-white/10 mb-4 shadow-lg shadow-black/20 group-hover:scale-105 transition-transform"><img src="${m.photo}" alt="รูปของ ${m.name}" class="w-full h-full object-cover"></span>
+        <span class="w-full">
+          <span class="block font-semibold text-white text-sm sm:text-base leading-snug break-words">${m.name}</span>
+          <span class="block text-xs sm:text-sm text-slate-400 mt-2 leading-snug">${m.role}</span>
+        </span>
+        <span class="mt-4 text-xs font-medium text-amber-300 opacity-80 group-hover:opacity-100">ดูข้อมูลสมาชิก</span>
+      </button>`;
+    document.getElementById('team-grid').innerHTML = `
+      <div class="flex justify-center">${renderMemberCard(MEMBERS[0], 0, 'max-w-xs member-president')}</div>
+      <div class="grid grid-cols-2 gap-3 sm:gap-4 max-w-2xl mx-auto">${MEMBERS.slice(1, 3).map((m, i) => renderMemberCard(m, i + 1, 'member-deputy')).join('')}</div>
+      <div id="team-extra" class="team-extra team-collapsed grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4" aria-hidden="true" inert style="max-height:0px">${MEMBERS.slice(3).map((m, i) => renderMemberCard(m, i + 3)).join('')}</div>
+      <button id="team-toggle" type="button" onclick="toggleMoreMembers()" aria-expanded="false" class="mx-auto mt-5 flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-6 py-3 text-sm font-semibold text-white hover:bg-white/[0.12] hover:border-amber-300/40 transition-all">
+        <span id="team-toggle-label">ดูสมาชิกเพิ่มเติม (12 คน)</span>
+        <svg id="team-toggle-icon" class="w-4 h-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+      </button>`;;
+    function toggleMoreMembers() {
+      const extra = document.getElementById('team-extra');
+      const button = document.getElementById('team-toggle');
+      const label = document.getElementById('team-toggle-label');
+      const icon = document.getElementById('team-toggle-icon');
+      const extraCards = extra.querySelectorAll('.member-card');
+      const expanded = extra.classList.contains('team-collapsed');
+      button.setAttribute('aria-expanded', String(expanded));
+      label.textContent = expanded ? 'ซ่อนรายชื่อเพิ่มเติม' : 'ดูสมาชิกเพิ่มเติม (12 คน)';
+      icon.classList.toggle('rotate-180', expanded);
+      if (expanded) {
+        extra.inert = false;
+        extra.setAttribute('aria-hidden', 'false');
+        extra.classList.remove('team-collapsed');
+        extra.style.maxHeight = `${extra.scrollHeight}px`;
+        window.setTimeout(() => {
+          if (!extra.classList.contains('team-collapsed')) extra.style.maxHeight = 'none';
+        }, 700);
+        extraCards.forEach((card, index) => {
+          card.classList.remove('member-collapse-out');
+          card.style.setProperty('--member-enter-delay', `${Math.min(index * 55, 605)}ms`);
+          card.classList.remove('member-expand-in');
+          void card.offsetWidth;
+          card.classList.add('member-expand-in');
+        });
+      } else {
+        extra.style.maxHeight = `${extra.scrollHeight}px`;
+        void extra.offsetHeight;
+        extra.classList.add('team-collapsed');
+        extra.style.maxHeight = '0px';
+        extra.inert = true;
+        extra.setAttribute('aria-hidden', 'true');
+        extraCards.forEach((card, index) => {
+          card.classList.add('member-animation-done');
+          card.classList.remove('member-visible', 'member-expand-in');
+          card.style.setProperty('--member-exit-delay', `${Math.min(index * 25, 275)}ms`);
+          card.classList.add('member-collapse-out');
+        });
+      }
+    }    if ('IntersectionObserver' in window) {
+      const memberBorderObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('member-visible');
+            memberBorderObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.25 });
+      document.querySelectorAll('.member-card').forEach(card => memberBorderObserver.observe(card));
+    }
+    // LocalStorage Helpers (Pure Client-Side)
+    function getLikesMap() {
+      try {
+        return JSON.parse(localStorage.getItem('nexon_policy_likes') || '{}');
+      } catch {
+        return {};
+      }
+    }
+    function saveLikesMap(map) {
+      try {
+        localStorage.setItem('nexon_policy_likes', JSON.stringify(map));
+      } catch {}
+    }
+
+    // Toast Helper
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    // Render Bento Grid Cards
+    let activeFilter = 'all';
+    function renderBentoGrid(filter = 'all') {
+      activeFilter = filter;
+      const grid = document.getElementById('bento-grid');
+      const likesMap = getLikesMap();
+      const filtered = filter === 'all' ? POLICIES : POLICIES.filter(p => p.category === filter);
+
+      grid.innerHTML = filtered.map((p, idx) => {
+        const isFeatured = p.featured && filter === 'all';
+        const likeInfo = likesMap[p.id] || { count: 24 + parseInt(p.id, 10) * 7, liked: false };
+
+        return `
+          <article
+            data-policy-id="${p.id}"
+            class=" glass-card rounded-xl p-6 sm:p-8 flex flex-col justify-between cursor-pointer group ${isFeatured ? 'md:col-span-2 ' : ''}"
+            onclick="openPolicyModal('${p.id}')"
+          >
+            <div class="relative z-10">
+              <!-- Card Top Bar -->
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <span class="policy-icon">${POLICY_ICONS[p.category]}</span><span class="text-sm text-slate-400">นโยบายที่ ${p.id} <span class="text-white/30">/</span> ${p.categoryLabel}</span>
+              </div>
+
+              <!-- Title & Summary -->
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-2.5 group-hover:text-blue-300 transition-colors">
+                ${p.title}
+              </h3>
+              <p class="text-sm sm:text-[15px] text-zinc-300/85 leading-relaxed mb-6">
+                ${p.summary}
+              </p>
+
+              
+            </div>
+
+            <!-- Card Footer -->
+            <div class="relative z-10 pt-4 border-t border-white/10 flex items-center justify-between">
+              <span class="inline-flex items-center gap-1.5 text-xs text-slate-400">
+                <svg class="w-4 h-4 ${likeInfo.liked ? 'text-amber-500 fill-amber-500' : 'text-slate-400'}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                </svg>
+                <span>${likeInfo.count}</span>
+              </span>
+
+              <span class="text-sm font-medium text-blue-400">ดูรายละเอียด</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      
+    }
+
+    // Open Apple-Style Policy Modal
+    function openPolicyModal(policyId) {
+      const policy = POLICIES.find(p => p.id === policyId);
+      if (!policy) return;
+
+      const likesMap = getLikesMap();
+      const likeInfo = likesMap[policy.id] || { count: 24 + parseInt(policy.id, 10) * 7, liked: false };
+
+      const content = document.getElementById('modal-content');
+      content.innerHTML = `
+        <div class="flex items-center gap-3 mb-5">
+          <span class="policy-icon policy-icon-large">${POLICY_ICONS[policy.category]}</span>
+          <span class="policy-icon policy-icon-large"></span>
+          
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-blue-400">นโยบายที่ ${policy.id} • ${policy.categoryLabel}</span>
+            <h3 id="modal-title" class="text-2xl sm:text-3xl font-bold text-white mt-0.5">${policy.title}</h3>
+          </div>
+        </div>
+
+        <p class="text-zinc-200 text-base sm:text-lg leading-relaxed mb-7">
+          ${policy.summary}
+        </p>
+
+        <div class="mb-7">
+          <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3.5">รายละเอียดที่เราอยากทำให้เกิดขึ้น</h4>
+          <ul class="space-y-3">
+            ${policy.highlights.map(item => `
+              <li class="flex items-start gap-3 text-sm sm:text-base text-zinc-200">
+                <span class="text-slate-400">•</span><span>${item}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-white/10">
+
+          <button onclick="closePolicyModal()" class="w-full sm:w-auto px-6 py-3 rounded-full bg-white text-black font-semibold text-sm hover:bg-zinc-200 transition-colors">
+            ปิดหน้าต่าง
+          </button>
+        </div>
+      `;
+
+      const modal = document.getElementById('policy-modal');
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openMemberModal(memberIndex) {
+      const member = MEMBERS[memberIndex];
+      if (!member) return;
+      const instagram = member.instagram
+        ? `<a href="https://www.instagram.com/${encodeURIComponent(member.instagram.replace(/^@/, ''))}/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200 transition-colors"><span>${member.instagram}</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-width="2.5"/></svg></a>`
+        : '<span class="text-slate-400">ยังไม่มีข้อมูล</span>';
+      document.getElementById('modal-content').innerHTML = `
+        <div class="relative w-full h-[min(55vh,460px)] min-h-[240px] mb-5 rounded-2xl overflow-hidden border border-white/10 bg-[#0a1230] shadow-2xl shadow-black/40">
+          <img src="${member.photo}" alt="รูปของ ${member.name}" class="w-full h-full object-contain">
+          <span class="absolute bottom-3 left-3 rounded-full bg-black/45 backdrop-blur-md border border-white/10 px-3 py-1 text-xs text-white/90">สมาชิกพรรค Nexon</span>
+        </div>
+        <div class="mb-5 pr-8">
+          <h3 id="modal-title" class="text-xl sm:text-2xl font-bold text-white leading-snug">${member.name}</h3>
+          <p class="text-sm text-slate-400 mt-1">${member.role}</p>
+        </div>
+        <div class="space-y-3 rounded-xl border border-white/10 bg-white/[0.035] p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-sm"><span class="text-slate-400">ชื่อเล่น</span><span class="text-zinc-100 font-medium">${member.nickname || 'ยังไม่มีข้อมูล'}</span></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-sm"><span class="text-slate-400">Instagram</span>${instagram}</div>
+        </div>`;
+      const modal = document.getElementById('policy-modal');
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closePolicyModal() {
+      const modal = document.getElementById('policy-modal');
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function togglePolicyLike(policyId) {
+      const likesMap = getLikesMap();
+      const base = 24 + parseInt(policyId, 10) * 7;
+      const current = likesMap[policyId] || { count: base, liked: false };
+
+      current.liked = !current.liked;
+      current.count = current.liked ? current.count + 1 : Math.max(base, current.count - 1);
+      likesMap[policyId] = current;
+      saveLikesMap(likesMap);
+
+      openPolicyModal(policyId);
+      renderBentoGrid(activeFilter);
+      if (current.liked) {
+        showToast('ขอบคุณที่สนับสนุนนโยบายพรรค Nexon เบอร์ 2!');
+      }
+    }
+
+    // Initialize Everything on Window Load
+    window.addEventListener('DOMContentLoaded', () => {
+      
+      renderBentoGrid('all');
+      
+
+      // Segmented Control Filter Buttons
+      document.querySelectorAll('.seg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.seg-btn').forEach(b => {
+            b.classList.remove('active', 'text-white');
+            b.classList.add('text-slate-400');
+          });
+          btn.classList.add('active', 'text-white');
+          btn.classList.remove('text-slate-400');
+          renderBentoGrid(btn.dataset.filter);
+        });
+      });
+
+      // Mobile Menu Drawer
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const drawer = document.getElementById('mobile-drawer');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      function toggleDrawer(forceClose = false) {
+        const isOpen = forceClose ? false : !drawer.classList.contains('open');
+        drawer.classList.toggle('open', isOpen);
+        iconOpen.classList.toggle('hidden', isOpen);
+        iconClose.classList.toggle('hidden', !isOpen);
+      }
+
+      menuBtn.addEventListener('click', () => toggleDrawer());
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => toggleDrawer(true));
+      });
+
+      // Modal Close Events
+      document.getElementById('modal-close').addEventListener('click', closePolicyModal);
+      document.getElementById('policy-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'policy-modal') closePolicyModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closePolicyModal();
+      });
+
+          });
+  </script>
+<script>
+  window.addEventListener('load', () => {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const io = new IntersectionObserver(list => list.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }));
+    document.querySelectorAll('main section:not(#hero) > div').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+  });
+  </script>
+</body>
+</html>
